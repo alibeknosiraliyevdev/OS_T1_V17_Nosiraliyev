@@ -1,4 +1,4 @@
-# OS_T1_V17_Baxtiyorov — 1-topshiriq, 17-variant
+# OS_T1_V17_Nosiraliyev — 1-topshiriq, 17-variant
 
 C tili asoslari, kompilyatsiya bosqichlari va pointerlar.
 
